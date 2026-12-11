@@ -1,1 +1,1 @@
---platform=linux/arm64 moelin/1panel:latest
+--platform=linux/arm64 moelin/1panel:v1
